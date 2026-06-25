@@ -11,7 +11,8 @@
     "emitDecoratorMetadata": true,               // Emits design-type metadata for decorated declarations
     "outDir": "./dist",                          // Output directory for compiled files
     "rootDir": "./src",                          // Root directory of input files
-    "forceConsistentCasingInFileNames": true     // Ensures consistent casing in file names
+    "forceConsistentCasingInFileNames": true,     // Ensures consistent casing in file names
+    "ignoreDeprecations": "5.0"
   },
   "include": ["src"],
   "exclude": ["node_modules", "dist"]
